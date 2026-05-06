@@ -1,0 +1,25 @@
+{
+  "name": "هدوء - تتبع الصحة النفسية",
+  "short_name": "هدوء",
+  "description": "تتبع يومي خفيف للصحة النفسية",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A1128",
+  "theme_color": "#00C8FF",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "data/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

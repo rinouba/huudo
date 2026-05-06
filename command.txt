@@ -1,0 +1,104 @@
+Build a complete Progressive Web App (PWA) in Arabic called "هدوء".
+
+The app is a lightweight mental wellness daily tracker that works fully offline and stores all data locally in the browser.
+
+🎯 Core Features
+Daily experience:
+Show one random calming quote (once per day only)
+Then start a daily questionnaire
+Question system:
+There are 5 categories:
+Emotional
+Cognitive
+Social
+Physical
+Behavioral
+Each category has 5 questions stored in a JSON file
+Each day:
+Randomly select 2–3 questions from each category
+Total questions per day: 10–12
+Questions are displayed using a smooth swipe slider (mobile-first UX)
+Each question has 4 choices:
+Poor
+OK
+Good
+Great
+User MUST answer all questions before proceeding
+📊 Analysis System
+Assign numeric values to answers (1–4)
+Calculate score for each category
+Identify the lowest scoring category (most affected)
+📈 Results Screen
+Show:
+A radar or bar chart using Chart.js
+Scores of all 5 categories
+Highlight weakest category
+Display:
+Short analysis text
+Personalized recommendation
+🧘 Recommendations System
+
+Based on weakest category:
+
+Show:
+Interactive breathing exercise (animated circle expanding/contracting)
+Relaxation timer
+Short advice text
+Motivational quote
+💾 Data Handling
+Use:
+JSON file for:
+questions
+quotes
+recommendations
+exercises
+Use:
+LocalStorage for:
+daily results
+history tracking
+📅 History
+Store daily results
+Show simple chart (line chart) for progress over time
+🎨 UI Design
+Language: Arabic (RTL)
+Dark mode only
+
+Colors:
+
+Background gradient: #0A1128 → #162447
+Accent: #00C8FF
+Text: white / light gray
+
+Style:
+
+Minimalist
+Glassmorphism cards (blur + transparency)
+Smooth animations
+Mobile-first
+⚙️ PWA Requirements
+Include:
+manifest.json
+service worker (for offline support)
+App must:
+work offline
+be installable on mobile
+📁 Project Structure
+
+Create clean structure:
+
+index.html
+/css
+/js
+/data (JSON files)
+/components
+manifest.json
+service-worker.js
+⚡ Performance
+Keep it very lightweight
+No heavy libraries except Chart.js
+Optimize for mobile
+❗ Important
+No login system
+No backend
+Everything runs locally
+Clean, readable, modular code

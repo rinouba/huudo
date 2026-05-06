@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="هدوء - تتبع يومي خفيف للصحة النفسية">
+  <meta name="theme-color" content="#00C8FF">
+  <title>هدوء</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <h1>هدوء</h1>
+      <nav class="nav-tabs">
+        <button class="nav-tab active" data-screen="home">الرئيسية</button>
+        <button class="nav-tab" data-screen="history">السجل</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home-screen" class="screen active">
+        <div id="quote-container" class="glass-card hidden">
+          <p id="daily-quote" class="quote-text"></p>
+          <button id="start-btn" class="btn btn-primary">ابدأ التقييم اليومي</button>
+        </div>
+
+        <div id="welcome-container" class="glass-card hidden">
+          <h2>مرحباً بك في هدوء</h2>
+          <p>تتبع صحتك النفسية يومياً بخطوات بسيطة</p>
+          <button id="first-start-btn" class="btn btn-primary">ابدأ الآن</button>
+        </div>
+      </section>
+
+      <section id="questionnaire-screen" class="screen hidden">
+        <div class="progress-bar-container">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <div id="question-counter" class="counter-text"></div>
+        
+        <div id="slider-container" class="slider-wrapper">
+          <div id="questions-slider" class="questions-slider"></div>
+        </div>
+
+        <div id="navigation-container" class="nav-buttons hidden">
+          <button id="prev-btn" class="btn btn-secondary">السابق</button>
+          <button id="next-btn" class="btn btn-primary">التالي</button>
+        </div>
+      </section>
+
+      <section id="results-screen" class="screen hidden">
+        <div class="glass-card">
+          <h2>نتائج تقييمك اليوم</h2>
+          <div class="chart-container">
+            <canvas id="results-chart"></canvas>
+          </div>
+          <div id="weakest-category" class="weakest-category"></div>
+          <div id="analysis-text" class="analysis-text"></div>
+          <div id="recommendation-text" class="recommendation-text"></div>
+          <div class="results-buttons">
+            <button id="exercises-btn" class="btn btn-primary">تمارين الاسترخاء</button>
+            <button id="home-from-results-btn" class="btn btn-secondary">العودة للرئيسية</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="recommendations-screen" class="screen hidden">
+        <div class="glass-card">
+          <h2 id="exercise-title">تمارين الاسترخاء</h2>
+          
+          <div id="breathing-exercise" class="exercise-section">
+            <h3>تمرين التنفس العميق</h3>
+            <div id="breathing-circle" class="breathing-circle">
+              <span id="breathing-text">استنشق</span>
+            </div>
+            <div id="breathing-instructions" class="instructions"></div>
+            <button id="start-breathing-btn" class="btn btn-primary">ابدأ التمرين</button>
+            <button id="stop-breathing-btn" class="btn btn-secondary hidden">إيقاف</button>
+          </div>
+
+          <div id="relaxation-timer" class="exercise-section">
+            <h3>مؤقت الاسترخاء</h3>
+            <div id="timer-display" class="timer-display">05:00</div>
+            <div class="timer-options">
+              <button class="timer-option btn btn-small" data-time="60">1 دقيقة</button>
+              <button class="timer-option btn btn-small" data-time="120">2 دقيقة</button>
+              <button class="timer-option btn btn-small" data-time="180">3 دقائق</button>
+              <button class="timer-option btn btn-small active" data-time="300">5 دقائق</button>
+            </div>
+            <button id="start-timer-btn" class="btn btn-primary">ابدأ المؤقت</button>
+            <button id="stop-timer-btn" class="btn btn-secondary hidden">إيقاف</button>
+          </div>
+
+          <div id="advice-section" class="advice-section">
+            <p id="advice-text"></p>
+            <p id="motivational-quote" class="motivational-quote"></p>
+          </div>
+
+          <button id="back-from-exercises-btn" class="btn btn-secondary">العودة</button>
+        </div>
+      </section>
+
+      <section id="history-screen" class="screen hidden">
+        <div class="glass-card">
+          <h2>سجل تقدمك</h2>
+          <div class="chart-container">
+            <canvas id="history-chart"></canvas>
+          </div>
+          <div id="history-summary" class="history-summary"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="install-banner" class="install-banner hidden">
+      <p>ثبّت التطبيق لتجربة أفضل</p>
+      <button id="install-btn" class="btn btn-primary">تثبيت</button>
+      <button id="dismiss-install-btn" class="btn btn-small">لاحقاً</button>
+    </div>
+  </div>
+
+  <script src="./js/data-manager.js"></script>
+  <script src="./js/questionnaire.js"></script>
+  <script src="./js/chart-manager.js"></script>
+  <script src="./js/ui.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

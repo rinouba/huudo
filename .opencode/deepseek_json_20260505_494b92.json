@@ -1,0 +1,9 @@
+{
+  "model": "claude-3-sonnet-20240229",
+  "provider": "anthropic",
+  "temperature": 0.7,
+  "maxTokens": 8000,
+  "systemPrompt": "أنت مساعد برمجة محترف. أجب بالعربية دائماً، وقدم كود كامل وجاهز للاستخدام مع تعليقات توضيحية. استخدم أفضل ممارسات البرمجة.",
+  "apiBase": "https://agentrouter.org",
+  "apiKey": "sk-YxR1vp0kgPxTFEcWL8xQ5BM2crqiyGAN5X1MGngvfswwF3O6"
+}
